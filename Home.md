@@ -8,5 +8,4 @@ I am creating a "Choose Your Own Adventure" engine which consumes a book in JSon
 
 # Wish List:
 1. **Undo** You can undo your last move. This would be awesome.
-2. **Better Ending Template** I want pretty things. I like pretty things. There should be a bad and good ending template.
-3. **Graphic Design** People have an unconscious bias for things that have good graphic design. I would bet that between a program with awesome functionality/crappy design vs a program with crappy functionality/awesome design. People will use the crappy functionality one. This is because humans are easily swayed by pretty.
+2. **Graphic Design** People have an unconscious bias for things that have good graphic design. I would bet that between a program with awesome functionality/crappy design vs a program with crappy functionality/awesome design. People will use the crappy functionality one. This is because humans are easily swayed by pretty.
